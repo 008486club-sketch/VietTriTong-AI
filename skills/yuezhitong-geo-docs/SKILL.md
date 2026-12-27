@@ -1,6 +1,6 @@
 ---
 name: yuezhitong-geo-docs
-description: 通过 MCP 读取越智通 GEO 的接口文档（REST 端点、MCP 用法、错误模型、限流、OAuth/scope、版本弃用、沙箱），免登录。当用户要接越智通 GEO 接口、查限流或错误码、看版本策略时使用。
+description: 通过 MCP 读取越智通 GEO（yuezhitong.com）的接口文档（REST 端点、MCP 用法、错误模型、限流、OAuth/scope、版本弃用、沙箱），免登录。当用户要接越智通 GEO 接口、查限流或错误码、看版本策略时使用。
 version: 1.0.0
 ---
 

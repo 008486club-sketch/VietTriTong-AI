@@ -1,6 +1,6 @@
 ---
 name: geo-audit
-description: 对任意公网 URL 运行越智通 GEO 体检（AI 可读性 8 维评分 0-100），并给出可执行的整改项。当用户问「我的网站在 AI 搜索里表现怎么样」、要 GEO/AEO 诊断、或要对比两个站点的 AI 可读性时使用。
+description: 对任意公网 URL 运行越智通 GEO（yuezhitong.com · VietTriTong GEO）体检（AI 可读性 8 维评分 0-100），并给出可执行的整改项。当用户问「我的网站在 AI 搜索里表现怎么样」、要 GEO/AEO 诊断、或要对比两个站点的 AI 可读性时使用。
 version: 1.1.0
 ---
 

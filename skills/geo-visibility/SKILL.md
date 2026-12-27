@@ -1,6 +1,6 @@
 ---
 name: geo-visibility
-description: 查越南市场的 AI 可见度数据：品牌在 AI 回答里被提及的比例（公开榜、趋势、时序分解），以及越南 60 城市场数据元信息。当用户问「越南品牌在 ChatGPT/Gemini 里被提到多少」「某品牌 AI 可见度变化」「越南城市数据」时使用。
+description: 查越南市场的 AI 可见度数据（越智通 GEO · yuezhitong.com）：品牌在 AI 回答里被提及的比例（公开榜、趋势、时序分解），以及越南 60 城市场数据元信息。当用户问「越南品牌在 ChatGPT/Gemini 里被提到多少」「某品牌 AI 可见度变化」「越南城市数据」时使用。
 version: 1.0.0
 ---
 
